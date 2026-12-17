@@ -1,5 +1,5 @@
 ---
-title: Video (Youtube) The Fourth Noble Truths
+title: Video (Youtube) The Four Noble Truths
 date: 2026-11-14
 duration: "25"
 description: "This is a video of our weekly Tuesday night group in Raleigh. The
