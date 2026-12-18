@@ -1,5 +1,5 @@
 ---
-title: so what are the Precepts really about?
+title: So what are the Precepts really about?
 date: 2026-12-18
 author: Cary Keishin Brief
 summary: "Layfolks are offered the five Precepts when they go on retreat and
