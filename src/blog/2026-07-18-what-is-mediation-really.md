@@ -1,5 +1,5 @@
 ---
-title: What is Mediation, Really?
+title: What is Meditation, Really?
 date: 2024-08-18
 author: Cary Keishin Brief
 summary: What is Mediation, Really?
