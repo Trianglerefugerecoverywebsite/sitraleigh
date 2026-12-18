@@ -1,5 +1,5 @@
 ---
-title: Mediation Practice
+title: Meditation Practice
 date: 2023-10-14
 author: Cary Keishin Brief
 summary: 'Upcoming dates for the rest of 2023 include October 14th,  November
