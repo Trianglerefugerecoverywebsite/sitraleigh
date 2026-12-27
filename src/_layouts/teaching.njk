@@ -41,7 +41,11 @@ layout: base.njk
     </video>
 
     {% elif media_type == "link" and media_url %}
-    <a href="{{ media_url }}" target="_blank" rel="noopener" class="btn-primary" style="margin-bottom:2rem;">Listen on Insight Timer &rarr;</a>
+    {# Button text follows the link, so a YouTube link never says "Insight Timer". #}
+    {% if "youtube.com" in media_url or "youtu.be" in media_url %}{% set link_label = "Watch on YouTube" %}
+    {% elif "insighttimer.com" in media_url or "insig.ht" in media_url %}{% set link_label = "Listen on Insight Timer" %}
+    {% else %}{% set link_label = "Open the recording" %}{% endif %}
+    <a href="{{ media_url }}" target="_blank" rel="noopener" class="btn-primary" style="margin:18px 8px 2rem 0;">{{ link_label }} &rarr;</a>
 
     {% elif media_url %}
     <div style="background:var(--parchment-2);border:0.5px solid rgba(122,96,48,0.2);border-radius:var(--radius-md);padding:24px;margin-bottom:2rem;display:flex;align-items:center;gap:16px;">
@@ -50,6 +54,11 @@ layout: base.njk
         Your browser does not support audio playback.
       </audio>
     </div>
+    {% endif %}
+
+    {# ── Optional YouTube button ────────────────────────── #}
+    {% if youtube_url and youtube_url != media_url %}
+    <a href="{{ youtube_url }}" target="_blank" rel="noopener" class="btn-primary" style="margin:18px 0 2rem 0;">Watch on YouTube &rarr;</a>
     {% endif %}
 
     {% if description %}
